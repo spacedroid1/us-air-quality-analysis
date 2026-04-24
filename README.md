@@ -63,7 +63,3 @@ aqi-project/
 3. Download EPA data from the link above (Annual AQI by County, 2015–2024) into `data/raw/`
 4. Run `python notebooks/setup_db.py` to create the database
 5. Open `notebooks/analysis.ipynb` in Jupyter
-
----
-
-*Built by Jin Kim Niu | [Portfolio](https://jinkimniu.framer.website) | [LinkedIn](https://www.linkedin.com/in/jin-kim-niu/)*
